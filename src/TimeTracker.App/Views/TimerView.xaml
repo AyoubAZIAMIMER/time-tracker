@@ -1,0 +1,97 @@
+<UserControl x:Class="TimeTracker.App.Views.TimerView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:TimeTracker.App"
+             xmlns:vm="clr-namespace:TimeTracker.App.ViewModels"
+             d:DataContext="{d:DesignInstance vm:TimerViewModel}"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d">
+
+    <Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" MaxWidth="520">
+
+            <!-- State pill -->
+            <Border HorizontalAlignment="Center" CornerRadius="20" Padding="14,6"
+                    Background="{DynamicResource Brush.SurfaceAlt}">
+                <StackPanel Orientation="Horizontal">
+                    <Ellipse Width="9" Height="9" VerticalAlignment="Center">
+                        <Ellipse.Style>
+                            <Style TargetType="Ellipse">
+                                <Setter Property="Fill" Value="{DynamicResource Brush.TextFaint}" />
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding IsRunning}" Value="True">
+                                        <Setter Property="Fill" Value="{DynamicResource Brush.Danger}" />
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Ellipse.Style>
+                    </Ellipse>
+                    <TextBlock Text="{Binding StateText}" Margin="8,0,0,0" VerticalAlignment="Center"
+                               FontSize="12.5" FontWeight="SemiBold" Foreground="{DynamicResource Brush.TextDim}" />
+                </StackPanel>
+            </Border>
+
+            <!-- Big clock -->
+            <TextBlock Text="{Binding ElapsedText}" HorizontalAlignment="Center" Margin="0,24,0,8"
+                       FontFamily="Consolas" FontSize="88" FontWeight="Bold"
+                       Foreground="{DynamicResource Brush.Text}" />
+
+            <!-- Controls -->
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,16,0,0">
+                <Button Command="{Binding PrimaryCommand}" Style="{StaticResource Button.Accent}"
+                        Height="52" MinWidth="170" FontSize="15"
+                        AutomationProperties.Name="{Binding PrimaryLabel}">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="{Binding PrimaryIcon}"
+                                   VerticalAlignment="Center" FontSize="15" />
+                        <TextBlock Text="{Binding PrimaryLabel}" Margin="10,0,0,0" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Button Command="{Binding StopCommand}" Height="52" MinWidth="120" Margin="14,0,0,0"
+                        FontSize="15" Foreground="{DynamicResource Brush.Danger}"
+                        AutomationProperties.Name="Stop">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="{x:Static local:Icons.Stop}"
+                                   VerticalAlignment="Center" FontSize="14" />
+                        <TextBlock Text="Stop" Margin="10,0,0,0" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+            </StackPanel>
+
+            <TextBlock Text="Press Space to start / pause · Esc to stop"
+                       HorizontalAlignment="Center" Margin="0,18,0,0"
+                       Style="{StaticResource Text.Caption}" Foreground="{DynamicResource Brush.TextFaint}" />
+
+            <!-- Inline notes prompt after stopping -->
+            <Border Style="{StaticResource Card}" Margin="0,28,0,0"
+                    Visibility="{Binding ShowNotesPrompt, Converter={StaticResource BoolToVis}}">
+                <StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="{x:Static local:Icons.Trophy}"
+                                   Foreground="{DynamicResource Brush.Success}" VerticalAlignment="Center" />
+                        <TextBlock Text="{Binding SavedSummary}" Margin="10,0,0,0" VerticalAlignment="Center"
+                                   FontWeight="SemiBold" Foreground="{DynamicResource Brush.Text}" />
+                    </StackPanel>
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBox x:Name="NotesBox" Grid.Column="0" Style="{StaticResource Input.Placeholder}"
+                                 Tag="Add a note (optional)…"
+                                 Text="{Binding NotesInput, UpdateSourceTrigger=PropertyChanged}">
+                            <TextBox.InputBindings>
+                                <KeyBinding Key="Return" Command="{Binding SaveNotesCommand}" />
+                            </TextBox.InputBindings>
+                        </TextBox>
+                        <Button Grid.Column="1" Content="Save" Command="{Binding SaveNotesCommand}"
+                                Style="{StaticResource Button.Accent}" Margin="10,0,0,0" Padding="18,0" />
+                    </Grid>
+                    <Button Content="Dismiss" Command="{Binding DismissNotesCommand}"
+                            Style="{StaticResource Button.Ghost}" HorizontalAlignment="Left" Margin="0,8,0,0" />
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </Grid>
+</UserControl>

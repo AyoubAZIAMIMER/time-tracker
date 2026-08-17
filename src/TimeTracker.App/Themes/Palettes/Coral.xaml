@@ -1,0 +1,20 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Coral — warm charcoal with a sunset-coral accent -->
+    <SolidColorBrush x:Key="Brush.Background"   Color="#17110F" />
+    <SolidColorBrush x:Key="Brush.Surface"      Color="#211814" />
+    <SolidColorBrush x:Key="Brush.SurfaceAlt"   Color="#2C201B" />
+    <SolidColorBrush x:Key="Brush.SurfaceHover" Color="#362820" />
+    <SolidColorBrush x:Key="Brush.Border"       Color="#3A2B24" />
+    <SolidColorBrush x:Key="Brush.Text"         Color="#F5EDE9" />
+    <SolidColorBrush x:Key="Brush.TextDim"      Color="#B6A69D" />
+    <SolidColorBrush x:Key="Brush.TextFaint"    Color="#7E6E65" />
+    <SolidColorBrush x:Key="Brush.Accent"       Color="#FF6B4A" />
+    <SolidColorBrush x:Key="Brush.AccentHover"  Color="#FF8264" />
+    <SolidColorBrush x:Key="Brush.AccentSoft"   Color="#37211B" />
+    <SolidColorBrush x:Key="Brush.OnAccent"     Color="#FFFFFF" />
+    <SolidColorBrush x:Key="Brush.Success"      Color="#46C08A" />
+    <SolidColorBrush x:Key="Brush.Warning"      Color="#E6A93B" />
+    <SolidColorBrush x:Key="Brush.Danger"       Color="#F0544F" />
+    <SolidColorBrush x:Key="Brush.TrackBg"      Color="#2C201A" />
+</ResourceDictionary>

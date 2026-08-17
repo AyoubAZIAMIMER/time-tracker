@@ -1,0 +1,22 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- ============ LIGHT THEME PALETTE ============ -->
+    <SolidColorBrush x:Key="Brush.Background"   Color="#FBFBFA" />
+    <SolidColorBrush x:Key="Brush.Surface"      Color="#FFFFFF" />
+    <SolidColorBrush x:Key="Brush.SurfaceAlt"   Color="#F2F1EF" />
+    <SolidColorBrush x:Key="Brush.SurfaceHover" Color="#ECEBE8" />
+    <SolidColorBrush x:Key="Brush.Border"       Color="#E5E4E1" />
+    <SolidColorBrush x:Key="Brush.Text"         Color="#1F1F1F" />
+    <SolidColorBrush x:Key="Brush.TextDim"      Color="#6A6A68" />
+    <SolidColorBrush x:Key="Brush.TextFaint"    Color="#9A9A97" />
+    <SolidColorBrush x:Key="Brush.Accent"       Color="#4C6EF5" />
+    <SolidColorBrush x:Key="Brush.AccentHover"  Color="#3B5BDB" />
+    <SolidColorBrush x:Key="Brush.AccentSoft"   Color="#E8ECFD" />
+    <SolidColorBrush x:Key="Brush.OnAccent"     Color="#FFFFFF" />
+    <SolidColorBrush x:Key="Brush.Success"      Color="#2FA35B" />
+    <SolidColorBrush x:Key="Brush.Warning"      Color="#C9862A" />
+    <SolidColorBrush x:Key="Brush.Danger"       Color="#D93D42" />
+    <SolidColorBrush x:Key="Brush.TrackBg"      Color="#ECEBE8" />
+
+</ResourceDictionary>

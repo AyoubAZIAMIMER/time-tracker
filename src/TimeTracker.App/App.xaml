@@ -1,0 +1,38 @@
+<Application x:Class="TimeTracker.App.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:TimeTracker.App"
+             xmlns:vm="clr-namespace:TimeTracker.App.ViewModels"
+             xmlns:views="clr-namespace:TimeTracker.App.Views">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <!-- The active palette (Dark/Light) is inserted at index 0 at runtime by
+                     ThemeManager. Controls.xaml references those brushes via DynamicResource. -->
+                <ResourceDictionary Source="Themes/Controls.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <!-- Value converters -->
+            <local:StringToVisibilityConverter x:Key="StrToVis" />
+            <local:BoolToVisibilityConverter x:Key="BoolToVis" />
+            <local:EmptyToVisibilityConverter x:Key="EmptyToVis" />
+
+            <!-- ViewModel-first navigation: each page VM renders as its matching View. -->
+            <DataTemplate DataType="{x:Type vm:DashboardViewModel}">
+                <views:DashboardView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:TimerViewModel}">
+                <views:TimerView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:CalendarViewModel}">
+                <views:CalendarView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:StatisticsViewModel}">
+                <views:StatisticsView />
+            </DataTemplate>
+            <DataTemplate DataType="{x:Type vm:SettingsViewModel}">
+                <views:SettingsView />
+            </DataTemplate>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

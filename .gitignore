@@ -1,0 +1,16 @@
+# Build output is redirected to %LOCALAPPDATA%\TimeTracker\build (see Directory.Build.props)
+# so bin/ and obj/ should never appear here, but ignore them just in case.
+bin/
+obj/
+publish/
+*.user
+
+# Local runtime database / backups
+*.db
+*.db-shm
+*.db-wal
+backups/
+
+# VS / Rider
+.vs/
+.idea/

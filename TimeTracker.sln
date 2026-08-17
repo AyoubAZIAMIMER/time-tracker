@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{CDF09FFE-6BC8-460C-9477-6478630CF098}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimeTracker.Core", "src\TimeTracker.Core\TimeTracker.Core.csproj", "{095D9762-F514-4575-AA2C-E246852DB837}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TimeTracker.App", "src\TimeTracker.App\TimeTracker.App.csproj", "{A73C76B7-4F7E-4FE0-9077-C27E0587D55B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{095D9762-F514-4575-AA2C-E246852DB837}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{095D9762-F514-4575-AA2C-E246852DB837}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{095D9762-F514-4575-AA2C-E246852DB837}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{095D9762-F514-4575-AA2C-E246852DB837}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A73C76B7-4F7E-4FE0-9077-C27E0587D55B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A73C76B7-4F7E-4FE0-9077-C27E0587D55B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A73C76B7-4F7E-4FE0-9077-C27E0587D55B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A73C76B7-4F7E-4FE0-9077-C27E0587D55B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{095D9762-F514-4575-AA2C-E246852DB837} = {CDF09FFE-6BC8-460C-9477-6478630CF098}
+		{A73C76B7-4F7E-4FE0-9077-C27E0587D55B} = {CDF09FFE-6BC8-460C-9477-6478630CF098}
+	EndGlobalSection
+EndGlobal

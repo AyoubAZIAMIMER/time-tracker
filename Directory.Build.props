@@ -1,0 +1,22 @@
+<Project>
+
+  <!--
+    Redirect build artifacts (bin/obj) OUT of the OneDrive-synced folder.
+    Building inside OneDrive causes constant sync churn and file-lock errors,
+    so all intermediate + output files go to %LOCALAPPDATA%\TimeTracker\build.
+    Only source stays in the synced project folder.
+  -->
+  <PropertyGroup>
+    <_ArtifactsRoot>$(LOCALAPPDATA)\TimeTracker\build\$(MSBuildProjectName)</_ArtifactsRoot>
+    <BaseIntermediateOutputPath>$(_ArtifactsRoot)\obj\</BaseIntermediateOutputPath>
+    <BaseOutputPath>$(_ArtifactsRoot)\bin\</BaseOutputPath>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+</Project>

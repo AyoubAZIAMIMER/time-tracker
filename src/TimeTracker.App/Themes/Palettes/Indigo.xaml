@@ -1,0 +1,20 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Indigo (original) -->
+    <SolidColorBrush x:Key="Brush.Background"   Color="#16171A" />
+    <SolidColorBrush x:Key="Brush.Surface"      Color="#1E1F24" />
+    <SolidColorBrush x:Key="Brush.SurfaceAlt"   Color="#26272E" />
+    <SolidColorBrush x:Key="Brush.SurfaceHover" Color="#2E3038" />
+    <SolidColorBrush x:Key="Brush.Border"       Color="#303138" />
+    <SolidColorBrush x:Key="Brush.Text"         Color="#EDEDEF" />
+    <SolidColorBrush x:Key="Brush.TextDim"      Color="#9A9CA5" />
+    <SolidColorBrush x:Key="Brush.TextFaint"    Color="#6B6D76" />
+    <SolidColorBrush x:Key="Brush.Accent"       Color="#5B7CFA" />
+    <SolidColorBrush x:Key="Brush.AccentHover"  Color="#6C8AFB" />
+    <SolidColorBrush x:Key="Brush.AccentSoft"   Color="#232A44" />
+    <SolidColorBrush x:Key="Brush.OnAccent"     Color="#FFFFFF" />
+    <SolidColorBrush x:Key="Brush.Success"      Color="#35C46B" />
+    <SolidColorBrush x:Key="Brush.Warning"      Color="#E0A93B" />
+    <SolidColorBrush x:Key="Brush.Danger"       Color="#E5484D" />
+    <SolidColorBrush x:Key="Brush.TrackBg"      Color="#2A2B31" />
+</ResourceDictionary>
